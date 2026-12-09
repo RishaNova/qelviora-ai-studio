@@ -1,8 +1,17 @@
 
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
+<script  src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><head>
+ <script>
+  const SUPABASE_URL = 'https://bmptavsaogkecbrgkjnh.supabase.co';
+
+  const SUPABASE_PUBLISHABLE_KEY = sb_publishable_ridaFpXEClMh-sbdtbiNIg_SdDoxO40;
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+  );
+ </script> <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10091b">
   <title>QELVIORA AI STUDIO</title>
